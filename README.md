@@ -169,6 +169,7 @@ _(iOS • iPadOS • macOS • watchOS • visionOS)_
 - [Equinox](https://equinoxmac.com) - Create dynamic macOS wallpapers - Solar, Time, or Light/Dark - for free.
 - [Hyperkey](https://hyperkey.app) - Turn Caps Lock into a Hyper key for custom keyboard shortcuts.
 - [Keka](https://www.keka.io) - The macOS file archiver.
+- [Klakk](https://tryklakk.com/en/download/#website-mac) - Plays mechanical keyboard sounds while you type, with a three-day trial and a one-time purchase.
 - [Latest](https://max.codes/latest/) - A small utility that keeps track of updates for all the apps on your Mac.
 - [MacPass](https://macpassapp.org) - A native, open source KeePass-compatible password manager for macOS.
 - [Noir](https://getnoir.app) - Dark mode for Safari, on every website.
