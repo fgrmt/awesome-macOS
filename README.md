@@ -176,6 +176,7 @@ _(iOS • iPadOS • macOS • watchOS • visionOS)_
 - [Shottr](https://shottr.cc) - A tiny, fast screenshot tool with annotations and scrolling capture.
 - [The Archive Browser](https://archivebrowser.c3.cx) - Browse the contents of archives, as well as extract them.
 - [The Unarchiver](https://unarchiver.c3.cx/unarchiver) - Unarchive almost any archive format.
+- [TidyByte](https://tidybyte.site/mac) - Cleans junk and duplicates, uninstalls apps with leftovers, and monitors the system.
 
 ## Others
 
